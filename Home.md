@@ -23,6 +23,7 @@ In the following sections you can find specific guidance and examples on how to 
     * [Exporting Objects](https://github.com/Macmod/godap/wiki/2.-Search#exporting-objects)
 * [3. Groups](https://github.com/Macmod/godap/wiki/3.-Groups)
     * [Membership Queries](https://github.com/Macmod/godap/wiki/3.-Groups#membership-queries)
+    * [Modifying Groups](https://github.com/Macmod/godap/wiki/3.-Groups#modifying-groups)
     * [Exporting Results](https://github.com/Macmod/godap/wiki/3.-Groups#exporting-results)
 * [4. DACLs](https://github.com/Macmod/godap/wiki/4.-DACLs)
     * [Searching a DACL](https://github.com/Macmod/godap/wiki/4.-DACLs#searching-a-dacl)
